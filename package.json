@@ -1,0 +1,37 @@
+{
+  "name": "dhan-accessibility-plugin",
+  "version": "0.1.0",
+  "description": "User-controlled Android accessibility bridge for DHAN AI QUEEN",
+  "type": "module",
+  "main": "dist/esm/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "files": [
+    "dist/",
+    "android/"
+  ],
+  "keywords": [
+    "capacitor",
+    "android",
+    "accessibility",
+    "dhan-ai"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.0.0",
+    "typescript": "^5.7.0"
+  },
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  }
+}

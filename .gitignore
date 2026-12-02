@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.gradle/
+build/
+.DS_Store
+*.log
+
+# Local backups; never publish these
+backups/
+*.backup
+package.json.before-capacitor

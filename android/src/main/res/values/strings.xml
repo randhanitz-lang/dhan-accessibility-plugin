@@ -1,0 +1,3 @@
+<resources>
+    <string name="dhan_accessibility_description">Allows DHAN AI QUEEN to read visible screen text and perform actions explicitly requested by the user. The user controls this service in Android Accessibility Settings.</string>
+</resources>

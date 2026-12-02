@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'DhanAccessibilityBuild'
+
+include ':capacitor-android'
+project(':capacitor-android').projectDir =
+    file('../node_modules/@capacitor/android/capacitor')
+
+include ':dhan-accessibility-plugin'
+project(':dhan-accessibility-plugin').projectDir =
+    file('../android')
