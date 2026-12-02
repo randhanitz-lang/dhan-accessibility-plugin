@@ -9,3 +9,10 @@ build/
 backups/
 *.backup
 package.json.before-capacitor
+
+# Local Android build outputs
+aar-output/
+*.aar
+
+# Local npm package archives
+*.tgz
